@@ -1,5 +1,5 @@
 ---
-draft: true
+draft: false
 layout: post
 type: event
 title: "Sortie de résidence : Cléa Chopard"
@@ -16,8 +16,10 @@ tarif: Gratuit, sans réservation
 ---
 <!--StartFragment-->
 
-Pour sa carte blanche, Cléa Chopard invite l’autrice et artiste suisse Julia Sorensen. 
+À l'occasion de sa sortie de résidence, Cléa Chopard invite l'autrice et artiste suisse Julia Sorensen à partager un temps de lecture-dialoguée.
 
-Ensemble, elles proposent une lecture-rencontre autour de projets d'écritures personnelles et collectives et notamment en lien avec un travail scénique construit à partir de témoignages, qui explore les problématiques soulevées par les politiques d'école inclusive en Suisse, auxquelles l'une d'elle a été frontalement confrontée et des questionnements qui en émergent. Il s'agira de se demander comment mettre en forme dans un projet artistique ou littéraire une situation dont les implications semblent relever en premier lieu de la sociologie, des sciences de l'éducation et de la politique. En s'appuyant sur des témoignages, des positionnements théoriques ou des bribes de vécus autour de situation d'exclusion en contexte scolaire.
+À partir d'extraits de textes en cours d'écriture, elles composeront une lecture à deux voix, guidée par une sélection de thématiques choisies ensemble. Toutes deux développent une pratique de l'écriture ancrée dans l'expérience.
+
+Cette rencontre prend place dans un moment particulier du processus d'écriture, celui où les textes sont encore en mouvement, fragiles, ouverts et non figés. Cléa Chopard et Julia Sorensen souhaitent partager cette matière en devenir, rendre perceptibles les questionnements qui la traversent et ouvrir un espace de dialogue autour de ce qui se joue dans l'acte d'écrire.
 
 <!--EndFragment-->
