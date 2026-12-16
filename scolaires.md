@@ -26,7 +26,7 @@ Elias Soma anime des ateliers auprès d'une classe d'UPE2A du collège Les Gayeu
 
 **Tous niveaux**
 
-Cette année 2025-2026, **Emmanuelle Tornero**, autrice d*'Une femme entre dans le champ*, donnera des ateliers d'écriture créative et d'éveil aux outils du numérique autour du son dans l'objectif de créer un Golden Record, dans une classe multi-niveaux de l'école primaire Jean de la Varende à Bovel.
+De septembre 2026 à mars 2027, **Salomé Ingelbrecht**, poétesse-plasticienne donnera des ateliers d'écriture plastique aux élèves du dispositif UPE2A du Collège des Chalais. 
 
 - - -
 
@@ -65,7 +65,7 @@ En 2024-2025, nous invitons **Antoine Giard**, **Izypt**, **Johana Blanc** et **
 
 - - -
 
-## Poètes en classe
+## Poètes en classe 
 
 *Primaires*
 
@@ -79,4 +79,4 @@ L'année 2025-2026, du 11 au 12 mai, nous accueillons **Héloïse Brézillon** e
 
 Nous réalisons chaque année des projets en milieu scolaire (ateliers, résidences...) avec les équipes pédagogiques qui le souhaitent. Après des discussions communes sur les envies et les besoins des établissements, la Maison de la Poésie conseille les équipes sur le choix d'un·e ou de plusieurs artistes et s'occupe ensuite des volets administratifs (rédaction et envoi des dossiers, rémunération des auteur·ices, etc.) et logistiques (transport, hébergement, etc.) du projet.
 
-Si l'élaboration d'un tel projet vous intéresse, n'hésitez pas à nous contacter au plus tôt dans l'année scolaire (les dossiers de demande de subventions sont à rendre au mois de mai, et nous acceptons de démarrer la conception des projets au plus tard à la mi-mars), par mail : marie.derrien@maiporennes.fr ; ou par téléphone : 02 99 51 33 32.
+Si l'élaboration d'un tel projet vous intéresse, n'hésitez pas à nous contacter au plus tôt dans l'année scolaire (les dossiers de demande de subventions sont à rendre au mois de mai, et nous acceptons de démarrer la conception des projets au plus tard à la mi-mars), par mail : mediation@maiporennes.fr ; ou par téléphone : 02 99 51 33 32.
